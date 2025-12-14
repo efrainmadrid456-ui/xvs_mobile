@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496379360194",
+    "project_id": "xvs-mobile",
+    "storage_bucket": "xvs-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496379360194:android:def067e21357a812c99c5b",
+        "android_client_info": {
+          "package_name": "com.example.xvs_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_CyASUvGNnZFJStW61qN2XR-xg2nytvI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
